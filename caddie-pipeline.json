@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 2,
+  "pipelines": {
+    "checks": {
+      "name": "Checks",
+      "jobs": [
+        {
+          "script": "typecheck",
+          "timeoutSeconds": 600
+        }
+      ]
+    }
+  }
+}
