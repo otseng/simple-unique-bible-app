@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "pipelines": {
-    "checks": {
-      "name": "Checks",
+    "hygiene": {
+      "name": "Hygiene",
       "jobs": [
         {
           "script": "typecheck",
