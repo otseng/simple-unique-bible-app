@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "project": "simple-unique-bible-app",
+  "current": {
+    "major": "maintenance",
+    "minor": "feature-iterations"
+  },
+  "history": {
+    "ideation": {
+      "idea-capture": {
+        "status": "done",
+        "date": "2022-10-31"
+      }
+    }
+  }
+}
