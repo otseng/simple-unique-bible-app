@@ -9,6 +9,15 @@
           "timeoutSeconds": 600
         }
       ]
+    },
+    "issue-run": {
+      "name": "Issue run",
+      "jobs": [
+        {
+          "script": "claude-issue",
+          "timeoutSeconds": 3600
+        }
+      ]
     }
   }
 }
